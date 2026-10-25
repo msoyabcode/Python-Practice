@@ -10,3 +10,6 @@ for i in list:
 
 
 print(dubplicate)
+
+
+ 
